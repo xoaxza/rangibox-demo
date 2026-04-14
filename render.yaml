@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: rangibox-demo
+    runtime: static
+    buildCommand: ./build.sh
+    staticPublishPath: dist
